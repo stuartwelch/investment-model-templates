@@ -2,7 +2,7 @@
 
 Blank, documented workbooks for valuation, screening and portfolio decisions. Enter data in the yellow cells and the rest updates.
 
-**[Project page](https://stuartwelch52.github.io/projects/templates.html)** | **[Portfolio](https://stuartwelch52.github.io/)** | **[Methodology](METHODOLOGY.md)**
+**[Project page](https://stuartwelch.github.io/projects/templates.html)** | **[Portfolio](https://stuartwelch.github.io/)** | **[Methodology](METHODOLOGY.md)**
 
 ## Summary
 
@@ -18,26 +18,26 @@ Every template follows the same standard: one Inputs tab with a note on where to
 
 | File | Contents |
 |---|---|
-| [DCF_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/DCF_Template.xlsx) | Discounted cash flow |
-| [DDM_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/DDM_Template.xlsx) | Dividend discount |
-| [Bank_Valuation_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/Bank_Valuation_Template.xlsx) | Bank excess return |
-| [Comparable_Companies_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/Comparable_Companies_Template.xlsx) | Comparable companies |
-| [Combined_Stock_Report_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/Combined_Stock_Report_Template.xlsx) | Combined stock report |
-| [Financial_Ratio_Analyzer_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/Financial_Ratio_Analyzer_Template.xlsx) | Financial ratio analyzer |
-| [Stock_Screener_Scorecard_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/Stock_Screener_Scorecard_Template.xlsx) | Stock screener scorecard |
-| [Portfolio_Tracker_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/Portfolio_Tracker_Template.xlsx) | Portfolio tracker |
-| [Rebalancing_Calculator_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/Rebalancing_Calculator_Template.xlsx) | Rebalancing calculator |
-| [Position_Sizing_Calculator_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/Position_Sizing_Calculator_Template.xlsx) | Position sizing calculator |
-| [Retirement_Growth_Projector_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/Retirement_Growth_Projector_Template.xlsx) | Retirement growth projector |
-| [Investment_Journal_Template.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/templates/Investment_Journal_Template.xlsx) | Investment journal |
+| [DCF_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/DCF_Template.xlsx) | Discounted cash flow |
+| [DDM_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/DDM_Template.xlsx) | Dividend discount |
+| [Bank_Valuation_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/Bank_Valuation_Template.xlsx) | Bank excess return |
+| [Comparable_Companies_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/Comparable_Companies_Template.xlsx) | Comparable companies |
+| [Combined_Stock_Report_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/Combined_Stock_Report_Template.xlsx) | Combined stock report |
+| [Financial_Ratio_Analyzer_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/Financial_Ratio_Analyzer_Template.xlsx) | Financial ratio analyzer |
+| [Stock_Screener_Scorecard_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/Stock_Screener_Scorecard_Template.xlsx) | Stock screener scorecard |
+| [Portfolio_Tracker_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/Portfolio_Tracker_Template.xlsx) | Portfolio tracker |
+| [Rebalancing_Calculator_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/Rebalancing_Calculator_Template.xlsx) | Rebalancing calculator |
+| [Position_Sizing_Calculator_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/Position_Sizing_Calculator_Template.xlsx) | Position sizing calculator |
+| [Retirement_Growth_Projector_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/Retirement_Growth_Projector_Template.xlsx) | Retirement growth projector |
+| [Investment_Journal_Template.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/templates/Investment_Journal_Template.xlsx) | Investment journal |
 
 **Worked examples (illustrative data)**
 
 | File | Contents |
 |---|---|
-| [Sample_Portfolio_Tracker.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/examples/Sample_Portfolio_Tracker.xlsx) | Portfolio tracker example |
-| [Sample_Rebalancing.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/examples/Sample_Rebalancing.xlsx) | Rebalancing example |
-| [Sample_Retirement_Projection.xlsx](https://github.com/Stuartwelch52/investment-model-templates/raw/main/examples/Sample_Retirement_Projection.xlsx) | Retirement projection example |
+| [Sample_Portfolio_Tracker.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/examples/Sample_Portfolio_Tracker.xlsx) | Portfolio tracker example |
+| [Sample_Rebalancing.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/examples/Sample_Rebalancing.xlsx) | Rebalancing example |
+| [Sample_Retirement_Projection.xlsx](https://github.com/stuartwelch/investment-model-templates/raw/main/examples/Sample_Retirement_Projection.xlsx) | Retirement projection example |
 
 ## Screenshots
 
@@ -68,6 +68,6 @@ Every template follows the same standard: one Inputs tab with a note on where to
 
 ## About
 
-Built by Stuart Welch. [LinkedIn](https://www.linkedin.com/in/stuartwwelch/) | [Portfolio](https://stuartwelch52.github.io/)
+Built by Stuart Welch. [LinkedIn](https://www.linkedin.com/in/stuartwwelch/) | [Portfolio](https://stuartwelch.github.io/)
 
 Educational analysis based on public information. Not investment advice. Results are dated and depend on the assumptions shown.
